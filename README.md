@@ -64,6 +64,3 @@ Fraud Cases: 492 (Highly Imbalanced Dataset)
 
 The application auto-trains the ML model during first deployment and runs fully in the cloud via Streamlit Cloud.
 
----
-
-##  Submitted by - Pranav S P
